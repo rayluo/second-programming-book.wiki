@@ -10,9 +10,9 @@ This book picks up exactly where we left off.
 
 This book will use a different style. You've grown into a capable learner already.
 This book will no longer hand-pick easiest concept and content for you.
-Instead, it will expose you to "normal" and mainstreasm materials, namely, the
-[official Python tutorial](https://docs.python.org/3.8/tutorial/index.html).
-But, fear not, this book will continue to handhold you during this journey!
+Instead, it will expose you to mainstream materials, namely, the
+<a href="https://docs.python.org/3.8/tutorial/index.html" target="_blank">official Python tutorial</a>.
+This book will continue to handhold you during this new journey.
 
 We will continue to use Python as our learning language.
 
