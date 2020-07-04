@@ -17,16 +17,20 @@ The new playground
 * Each new program will be known as a `repl` in this new playground.
   This is NOT a Python concept.
   Nonetheless, you will create one `repl` for each exercise from now on.
+  Also, each `repl` will have a random name such as `SillyRandomAnimal`.
+  You would want to change it to a more meaningful name for each of your program,
+  so that people around the world can use your program from this web page like this:
+  `https://YourProgramName.YourUserName.repl.run`.
 
   Note: Keep in mind that, your `repl` i.e. programs stored in `Repl` playground,
-  are publicly readable. That is OK.
+  are publicly readable. That is exciting! Your program make the world better!
   Just make sure you do not write personal or private information in your programs,
   which you should NOT do anyway.
 
 * You will soon notice that, when typing your program inside such this new playground,
   it will provide some hints for each function you type.
   You may not initially understand what those hints mean, but you will,
-  after you read each of those functions during your learning process.
+  after you learn each of those functions during your learning process.
   When in doubt, ask your mentor.
 
 
@@ -64,7 +68,7 @@ Now you can read mainstream learning materials and it is - what else - the
 
    That being said, I still prefer to learn and try things in its own program,
    because that way it is easier to try and retry.
-   Try it yourself, and You will know what I mean. ;-)
+   Try it yourself, and you will know what I mean. ;-)
 
    The interactive mode was NOT available in our First Book's playground,
    but, in this new book we are using a new playground.
